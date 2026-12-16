@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DeliveryIQ — Operations Intelligence</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+    <script src="{{ url_for('static', filename='js/plotly.min.js') }}"></script>
+</head>
+
+<body>
+
+    <!-- GLOBAL NAVIGATION -->
+
+    <header class="global-header">
+
+        <div class="brand">
+            <div class="brand-mark">D<span>.</span></div>
+
+            <div class="brand-text">
+                <span class="brand-name">deliveryiq.</span>
+                <span class="brand-caption">Operations Intelligence</span>
+            </div>
+        </div>
+
+        <nav class="view-switcher">
+
+            <button class="view-button active" data-view="workspace" onclick="setView('workspace')">
+
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <rect x="3" y="4" width="18" height="16" rx="2" />
+                    <path d="M13 4v16" />
+                </svg>
+
+                Workspace
+            </button>
+
+            <button class="view-button" data-view="dashboard" onclick="setView('dashboard')">
+
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <rect x="3" y="3" width="7" height="7" rx="1" />
+                    <rect x="14" y="3" width="7" height="7" rx="1" />
+                    <rect x="3" y="14" width="7" height="7" rx="1" />
+                    <rect x="14" y="14" width="7" height="7" rx="1" />
+                </svg>
+
+                Dashboard
+            </button>
+
+            <button class="view-button" data-view="assistant" onclick="setView('assistant')">
+
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5H4l2-4a8.5 8.5 0 1 1 15-4.5z" />
+                </svg>
+
+                Assistant
+            </button>
+
+        </nav>
+
+        <div class="header-right">
+
+            <div class="system-status" id="system-status">
+                <span class="status-dot"></span>
+                <span>Connecting</span>
+            </div>
+
+            <span class="header-separator"></span>
+
+            <div class="organization">
+                <span class="organization-avatar">Q</span>
+                <span>QuickDrop</span>
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- WORKSPACE -->
+
+    <main id="workspace" class="workspace" data-view="workspace">
+
+
+        <!-- LEFT PANEL: DASHBOARD -->
+
+        <section id="dashboard-page" class="dashboard-panel">
+
+            <div class="panel-toolbar">
+
+                <div class="panel-identifier">
+                    <span class="section-number">01</span>
+                    <span>Operations overview</span>
+                </div>
+
+                <div class="toolbar-actions">
+
+                    <button class="icon-button" onclick="loadDashboard()" title="Refresh dashboard">
+
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                            <path d="M20 7v5h-5" />
+                            <path d="M20 12a8 8 0 1 0-2 5" />
+                        </svg>
+
+                    </button>
+
+                    <button class="icon-button" onclick="togglePanel('dashboard')" title="Expand or restore dashboard">
+
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                            <path d="M8 3H3v5M16 3h5v5M21 16v5h-5M3 16v5h5" />
+                        </svg>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div class="dashboard-scroll">
+
+                <!-- Dashboard introduction -->
+
+                <section class="dashboard-intro">
+
+                    <div class="eyebrow">
+                        QUICKDROP / PERFORMANCE REPORT
+                    </div>
+
+                    <h1>Operations overview<span>.</span></h1>
+
+                    <p>
+                        Monitor delivery performance, customer experience
+                        and operational efficiency.
+                    </p>
+
+                    <div class="report-metadata">
+
+                        <div class="date-range">
+
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                                <rect x="3" y="5" width="18" height="16" rx="2" />
+                                <path d="M7 3v4M17 3v4M3 10h18" />
+                            </svg>
+
+                            Dec 2025 — Nov 2026
+
+                        </div>
+
+                        <span class="metadata-divider"></span>
+
+                        <span>5 cities</span>
+
+                        <span class="metadata-divider"></span>
+
+                        <span>Synthetic dataset</span>
+
+                    </div>
+
+                </section>
+
+
+                <div id="dashboard-error" class="dashboard-error" hidden>
+                </div>
+
+
+                <!-- Borderless KPI metrics -->
+
+                <section class="report-section">
+
+                    <div class="section-heading">
+                        <div>
+                            <span class="eyebrow">01 / KEY INDICATORS</span>
+                            <h2>Performance at a glance</h2>
+                        </div>
+
+                        <span class="section-note">Full reporting period</span>
+                    </div>
+
+                    <div id="kpi-grid" class="kpi-grid">
+
+                        <div class="loading-placeholder">
+                            Loading operational metrics...
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                <!-- Monthly trend -->
+
+                <section class="report-section">
+
+                    <div class="section-heading">
+
+                        <div>
+                            <span class="eyebrow">02 / ORDER ACTIVITY</span>
+                            <h2>Order volume over time</h2>
+                        </div>
+
+                        <span class="section-note">Monthly</span>
+
+                    </div>
+
+                    <div id="monthly-chart" class="chart chart-large">
+                    </div>
+
+                </section>
+
+
+                <!-- Regional performance -->
+
+                <section class="report-section">
+
+                    <div class="section-heading">
+                        <div>
+                            <span class="eyebrow">03 / REGIONAL PERFORMANCE</span>
+                            <h2>City-level operations</h2>
+                        </div>
+                    </div>
+
+                    <div class="chart-grid">
+
+                        <article class="chart-block">
+
+                            <div class="chart-heading">
+                                <h3>Cancellation rate</h3>
+                                <p>Percentage of total orders</p>
+                            </div>
+
+                            <div id="cancellation-chart" class="chart">
+                            </div>
+
+                        </article>
+
+                        <article class="chart-block">
+
+                            <div class="chart-heading">
+                                <h3>Delivery duration</h3>
+                                <p>Average minutes per delivery</p>
+                            </div>
+
+                            <div id="delivery-chart" class="chart">
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                </section>
+
+
+                <!-- Operational breakdown -->
+
+                <section class="report-section">
+
+                    <div class="section-heading">
+                        <div>
+                            <span class="eyebrow">04 / OPERATIONAL BREAKDOWN</span>
+                            <h2>Understanding delivery outcomes</h2>
+                        </div>
+                    </div>
+
+                    <div class="chart-grid">
+
+                        <article class="chart-block">
+
+                            <div class="chart-heading">
+                                <h3>Cancellation reasons</h3>
+                                <p>Distribution of cancelled orders</p>
+                            </div>
+
+                            <div id="reason-chart" class="chart">
+                            </div>
+
+                        </article>
+
+                        <article class="chart-block">
+
+                            <div class="chart-heading">
+                                <h3>Delivery categories</h3>
+                                <p>Fast, standard and delayed</p>
+                            </div>
+
+                            <div id="category-chart" class="chart">
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                </section>
+
+
+                <!-- Customer and peak performance -->
+
+                <section class="report-section">
+
+                    <div class="section-heading">
+                        <div>
+                            <span class="eyebrow">05 / SERVICE QUALITY</span>
+                            <h2>Experience and efficiency</h2>
+                        </div>
+                    </div>
+
+                    <div class="chart-grid">
+
+                        <article class="chart-block">
+
+                            <div class="chart-heading">
+                                <h3>Customer sentiment</h3>
+                                <p>Submitted feedback distribution</p>
+                            </div>
+
+                            <div id="feedback-chart" class="chart">
+                            </div>
+
+                        </article>
+
+                        <article class="chart-block">
+
+                            <div class="chart-heading">
+                                <h3>Peak-hour performance</h3>
+                                <p>Peak versus non-peak operations</p>
+                            </div>
+
+                            <div id="peak-chart" class="chart">
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                </section>
+
+
+                <!-- City performance table -->
+
+                <section class="report-section">
+
+                    <div class="section-heading">
+                        <div>
+                            <span class="eyebrow">06 / DETAILED REPORT</span>
+                            <h2>City performance register</h2>
+                        </div>
+
+                        <span class="section-note">All regions</span>
+                    </div>
+
+                    <div class="table-wrapper">
+
+                        <table id="city-table">
+
+                            <thead>
+                                <tr>
+                                    <th>City</th>
+                                    <th>Orders</th>
+                                    <th>Delivered</th>
+                                    <th>Cancelled</th>
+                                    <th>Cancel %</th>
+                                    <th>Avg. time</th>
+                                    <th>SLA breach</th>
+                                </tr>
+                            </thead>
+
+                            <tbody></tbody>
+
+                        </table>
+
+                    </div>
+
+                </section>
+
+
+                <footer class="dashboard-footer">
+                    <span>DeliveryIQ / Operational Intelligence</span>
+                    <span>Reporting period 2025–26</span>
+                </footer>
+
+            </div>
+
+        </section>
+
+
+        <!-- WORKSPACE DIVIDER -->
+
+        <div class="workspace-divider"></div>
+
+
+        <!-- RIGHT PANEL: CHATBOT -->
+
+        <section id="assistant-page" class="assistant-panel">
+
+            <div class="panel-toolbar">
+
+                <div class="panel-identifier">
+                    <span class="section-number">02</span>
+                    <span>Intelligence assistant</span>
+                </div>
+
+                <div class="toolbar-actions">
+
+                    <button id="reset-btn" class="text-button" onclick="resetChat()" title="Start a new conversation">
+
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                            <path d="M12 5v14M5 12h14" />
+                        </svg>
+
+                        New chat
+
+                    </button>
+
+                    <button class="icon-button" onclick="togglePanel('assistant')" title="Expand or restore assistant">
+
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                            <path d="M8 3H3v5M16 3h5v5M21 16v5h-5M3 16v5h5" />
+                        </svg>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- Conversation area -->
+
+            <div id="chat-messages" class="chat-messages">
+
+                <div id="welcome-screen" class="welcome-screen">
+
+                    <div class="assistant-mark">D.</div>
+
+                    <div class="eyebrow">
+                        YOUR OPERATIONS, EXPLAINED
+                    </div>
+
+                    <h1>What would you<br>like to investigate?</h1>
+
+                    <p>
+                        Ask questions about delivery performance,
+                        business policies and operational trends.
+                    </p>
+
+                    <div class="suggested-questions">
+
+                        <div class="suggestions-label">
+                            START A CONVERSATION
+                        </div>
+
+                        <button class="suggestion-btn" data-question="Which city has the highest cancellation rate?">
+
+                            <span class="suggestion-index">01</span>
+
+                            <span>
+                                Which city has the highest cancellation rate?
+                            </span>
+
+                            <span class="suggestion-arrow">↗</span>
+
+                        </button>
+
+                        <button class="suggestion-btn" data-question="Why are deliveries delayed in Bangalore?">
+
+                            <span class="suggestion-index">02</span>
+
+                            <span>
+                                Why are deliveries delayed in Bangalore?
+                            </span>
+
+                            <span class="suggestion-arrow">↗</span>
+
+                        </button>
+
+                        <button class="suggestion-btn" data-question="Show cancellation reasons as a pie chart.">
+
+                            <span class="suggestion-index">03</span>
+
+                            <span>
+                                Show cancellation reasons as a pie chart.
+                            </span>
+
+                            <span class="suggestion-arrow">↗</span>
+
+                        </button>
+
+                        <button class="suggestion-btn" data-question="What is the delivery SLA policy?">
+
+                            <span class="suggestion-index">04</span>
+
+                            <span>
+                                What is the delivery SLA policy?
+                            </span>
+
+                            <span class="suggestion-arrow">↗</span>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Fixed chat composer -->
+
+            <div class="composer-area">
+
+                <form id="chat-form" class="chat-form">
+
+                    <div class="composer">
+
+                        <textarea id="question-input" placeholder="Ask anything about your operations..." rows="2"
+                            maxlength="2000" autocomplete="off" aria-label="Your question"></textarea>
+
+                        <div class="composer-toolbar">
+
+                            <div class="composer-context">
+
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                                    <ellipse cx="12" cy="5" rx="8" ry="3" />
+                                    <path d="M4 5v7c0 4 16 4 16 0V5" />
+                                    <path d="M4 12v7c0 4 16 4 16 0v-7" />
+                                </svg>
+
+                                <span>QuickDrop data</span>
+
+                            </div>
+
+                            <button id="send-btn" class="send-button" type="submit" aria-label="Send message">
+
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 19V5M5 12l7-7 7 7" />
+                                </svg>
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </form>
+
+                <div class="composer-footer">
+
+                    <span id="memory-status">
+                        Context: 0/20 turns
+                    </span>
+
+                    <span>
+                        AI-generated insights · Verify important results
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- GLOBAL FOOTER -->
+
+    <footer class="global-footer">
+
+        <div>
+            <span class="footer-dot"></span>
+            DeliveryIQ
+            <span class="footer-divider">/</span>
+            Internal analytics workspace
+        </div>
+
+        <div>
+            SQLite · LangGraph · FAISS
+            <span class="footer-divider">|</span>
+            v1.0
+        </div>
+
+    </footer>
+
+
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+
+</body>
+
+</html>

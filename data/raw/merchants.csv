@@ -1,0 +1,251 @@
+merchant_id,merchant_name,city,merchant_category,preparation_time
+MER0001,QuickDrop Merchant 1,Bangalore,North Indian,20.49
+MER0002,QuickDrop Merchant 2,Hyderabad,Bakery,13.59
+MER0003,QuickDrop Merchant 3,Chennai,Bakery,12.94
+MER0004,QuickDrop Merchant 4,Mumbai,North Indian,19.57
+MER0005,QuickDrop Merchant 5,Delhi,South Indian,15.3
+MER0006,QuickDrop Merchant 6,Bangalore,Grocery,18.3
+MER0007,QuickDrop Merchant 7,Hyderabad,Fast Food,18.74
+MER0008,QuickDrop Merchant 8,Chennai,South Indian,13.3
+MER0009,QuickDrop Merchant 9,Mumbai,North Indian,13.59
+MER0010,QuickDrop Merchant 10,Delhi,Grocery,17.63
+MER0011,QuickDrop Merchant 11,Bangalore,North Indian,17.61
+MER0012,QuickDrop Merchant 12,Hyderabad,South Indian,12.6
+MER0013,QuickDrop Merchant 13,Chennai,Fast Food,11.73
+MER0014,QuickDrop Merchant 14,Mumbai,Fast Food,9.26
+MER0015,QuickDrop Merchant 15,Delhi,South Indian,10.83
+MER0016,QuickDrop Merchant 16,Bangalore,South Indian,17.31
+MER0017,QuickDrop Merchant 17,Hyderabad,Grocery,10.96
+MER0018,QuickDrop Merchant 18,Chennai,Cafe,11.94
+MER0019,QuickDrop Merchant 19,Mumbai,Cafe,12.28
+MER0020,QuickDrop Merchant 20,Delhi,Bakery,11.76
+MER0021,QuickDrop Merchant 21,Bangalore,North Indian,23.4
+MER0022,QuickDrop Merchant 22,Hyderabad,Bakery,13.32
+MER0023,QuickDrop Merchant 23,Chennai,Chinese,11.2
+MER0024,QuickDrop Merchant 24,Mumbai,South Indian,10.73
+MER0025,QuickDrop Merchant 25,Delhi,South Indian,14.37
+MER0026,QuickDrop Merchant 26,Bangalore,Fast Food,19.33
+MER0027,QuickDrop Merchant 27,Hyderabad,South Indian,10.55
+MER0028,QuickDrop Merchant 28,Chennai,North Indian,12.13
+MER0029,QuickDrop Merchant 29,Mumbai,Grocery,13.2
+MER0030,QuickDrop Merchant 30,Delhi,Bakery,15.12
+MER0031,QuickDrop Merchant 31,Bangalore,South Indian,17.19
+MER0032,QuickDrop Merchant 32,Hyderabad,Fast Food,19.56
+MER0033,QuickDrop Merchant 33,Chennai,South Indian,10.96
+MER0034,QuickDrop Merchant 34,Mumbai,Cafe,11.83
+MER0035,QuickDrop Merchant 35,Delhi,North Indian,18.47
+MER0036,QuickDrop Merchant 36,Bangalore,Chinese,15.34
+MER0037,QuickDrop Merchant 37,Hyderabad,Fast Food,14.63
+MER0038,QuickDrop Merchant 38,Chennai,Bakery,5.12
+MER0039,QuickDrop Merchant 39,Mumbai,Cafe,11.02
+MER0040,QuickDrop Merchant 40,Delhi,Bakery,16.59
+MER0041,QuickDrop Merchant 41,Bangalore,Grocery,21.22
+MER0042,QuickDrop Merchant 42,Hyderabad,Bakery,14.51
+MER0043,QuickDrop Merchant 43,Chennai,Bakery,10.65
+MER0044,QuickDrop Merchant 44,Mumbai,Fast Food,14.1
+MER0045,QuickDrop Merchant 45,Delhi,Fast Food,11.56
+MER0046,QuickDrop Merchant 46,Bangalore,Chinese,16.84
+MER0047,QuickDrop Merchant 47,Hyderabad,Grocery,12.62
+MER0048,QuickDrop Merchant 48,Chennai,South Indian,14.17
+MER0049,QuickDrop Merchant 49,Mumbai,South Indian,16.03
+MER0050,QuickDrop Merchant 50,Delhi,Grocery,10.71
+MER0051,QuickDrop Merchant 51,Bangalore,Bakery,19.97
+MER0052,QuickDrop Merchant 52,Hyderabad,South Indian,12.84
+MER0053,QuickDrop Merchant 53,Chennai,North Indian,8.97
+MER0054,QuickDrop Merchant 54,Mumbai,Fast Food,16.84
+MER0055,QuickDrop Merchant 55,Delhi,North Indian,19.09
+MER0056,QuickDrop Merchant 56,Bangalore,Fast Food,21.79
+MER0057,QuickDrop Merchant 57,Hyderabad,Chinese,11.48
+MER0058,QuickDrop Merchant 58,Chennai,Bakery,10.07
+MER0059,QuickDrop Merchant 59,Mumbai,Grocery,15.99
+MER0060,QuickDrop Merchant 60,Delhi,Chinese,18.93
+MER0061,QuickDrop Merchant 61,Bangalore,Bakery,17.56
+MER0062,QuickDrop Merchant 62,Hyderabad,North Indian,13.44
+MER0063,QuickDrop Merchant 63,Chennai,Grocery,7.68
+MER0064,QuickDrop Merchant 64,Mumbai,Cafe,11.41
+MER0065,QuickDrop Merchant 65,Delhi,Chinese,18.44
+MER0066,QuickDrop Merchant 66,Bangalore,Grocery,23.07
+MER0067,QuickDrop Merchant 67,Hyderabad,Bakery,13.78
+MER0068,QuickDrop Merchant 68,Chennai,Fast Food,14.01
+MER0069,QuickDrop Merchant 69,Mumbai,Bakery,16.08
+MER0070,QuickDrop Merchant 70,Delhi,Chinese,14.06
+MER0071,QuickDrop Merchant 71,Bangalore,Grocery,20.08
+MER0072,QuickDrop Merchant 72,Hyderabad,Grocery,18.61
+MER0073,QuickDrop Merchant 73,Chennai,Grocery,10.89
+MER0074,QuickDrop Merchant 74,Mumbai,Chinese,19.69
+MER0075,QuickDrop Merchant 75,Delhi,North Indian,8.14
+MER0076,QuickDrop Merchant 76,Bangalore,Bakery,21.47
+MER0077,QuickDrop Merchant 77,Hyderabad,North Indian,14.26
+MER0078,QuickDrop Merchant 78,Chennai,Chinese,10.1
+MER0079,QuickDrop Merchant 79,Mumbai,Fast Food,15.28
+MER0080,QuickDrop Merchant 80,Delhi,Cafe,10.04
+MER0081,QuickDrop Merchant 81,Bangalore,Bakery,18.34
+MER0082,QuickDrop Merchant 82,Hyderabad,Bakery,15.07
+MER0083,QuickDrop Merchant 83,Chennai,Cafe,15.43
+MER0084,QuickDrop Merchant 84,Mumbai,Bakery,13.45
+MER0085,QuickDrop Merchant 85,Delhi,South Indian,13.57
+MER0086,QuickDrop Merchant 86,Bangalore,North Indian,17.49
+MER0087,QuickDrop Merchant 87,Hyderabad,Fast Food,16.75
+MER0088,QuickDrop Merchant 88,Chennai,Chinese,11.99
+MER0089,QuickDrop Merchant 89,Mumbai,North Indian,13.41
+MER0090,QuickDrop Merchant 90,Delhi,Grocery,17.54
+MER0091,QuickDrop Merchant 91,Bangalore,Cafe,19.29
+MER0092,QuickDrop Merchant 92,Hyderabad,South Indian,16.91
+MER0093,QuickDrop Merchant 93,Chennai,Cafe,8.89
+MER0094,QuickDrop Merchant 94,Mumbai,Bakery,14.02
+MER0095,QuickDrop Merchant 95,Delhi,Chinese,14.82
+MER0096,QuickDrop Merchant 96,Bangalore,South Indian,14.61
+MER0097,QuickDrop Merchant 97,Hyderabad,Bakery,14.89
+MER0098,QuickDrop Merchant 98,Chennai,Grocery,11.78
+MER0099,QuickDrop Merchant 99,Mumbai,Chinese,15.02
+MER0100,QuickDrop Merchant 100,Delhi,Grocery,15.3
+MER0101,QuickDrop Merchant 101,Bangalore,South Indian,14.75
+MER0102,QuickDrop Merchant 102,Hyderabad,North Indian,12.74
+MER0103,QuickDrop Merchant 103,Chennai,Cafe,9.97
+MER0104,QuickDrop Merchant 104,Mumbai,Bakery,12.59
+MER0105,QuickDrop Merchant 105,Delhi,Fast Food,15.52
+MER0106,QuickDrop Merchant 106,Bangalore,South Indian,20.21
+MER0107,QuickDrop Merchant 107,Hyderabad,South Indian,19.66
+MER0108,QuickDrop Merchant 108,Chennai,North Indian,11.52
+MER0109,QuickDrop Merchant 109,Mumbai,Cafe,15.77
+MER0110,QuickDrop Merchant 110,Delhi,Fast Food,15.78
+MER0111,QuickDrop Merchant 111,Bangalore,Bakery,13.24
+MER0112,QuickDrop Merchant 112,Hyderabad,Cafe,13.92
+MER0113,QuickDrop Merchant 113,Chennai,Bakery,11.18
+MER0114,QuickDrop Merchant 114,Mumbai,Grocery,22.39
+MER0115,QuickDrop Merchant 115,Delhi,North Indian,15.42
+MER0116,QuickDrop Merchant 116,Bangalore,Chinese,19.9
+MER0117,QuickDrop Merchant 117,Hyderabad,Chinese,13.9
+MER0118,QuickDrop Merchant 118,Chennai,Bakery,7.49
+MER0119,QuickDrop Merchant 119,Mumbai,Cafe,18.43
+MER0120,QuickDrop Merchant 120,Delhi,North Indian,18.26
+MER0121,QuickDrop Merchant 121,Bangalore,Grocery,21.37
+MER0122,QuickDrop Merchant 122,Hyderabad,North Indian,11.27
+MER0123,QuickDrop Merchant 123,Chennai,Cafe,15.21
+MER0124,QuickDrop Merchant 124,Mumbai,Grocery,10.79
+MER0125,QuickDrop Merchant 125,Delhi,Grocery,17.76
+MER0126,QuickDrop Merchant 126,Bangalore,South Indian,25.57
+MER0127,QuickDrop Merchant 127,Hyderabad,South Indian,11.03
+MER0128,QuickDrop Merchant 128,Chennai,Chinese,9.3
+MER0129,QuickDrop Merchant 129,Mumbai,South Indian,15.3
+MER0130,QuickDrop Merchant 130,Delhi,Grocery,14.49
+MER0131,QuickDrop Merchant 131,Bangalore,South Indian,14.35
+MER0132,QuickDrop Merchant 132,Hyderabad,Chinese,14.21
+MER0133,QuickDrop Merchant 133,Chennai,Cafe,7.81
+MER0134,QuickDrop Merchant 134,Mumbai,Bakery,16.42
+MER0135,QuickDrop Merchant 135,Delhi,Fast Food,13.24
+MER0136,QuickDrop Merchant 136,Bangalore,Bakery,23.65
+MER0137,QuickDrop Merchant 137,Hyderabad,South Indian,11.65
+MER0138,QuickDrop Merchant 138,Chennai,Fast Food,10.03
+MER0139,QuickDrop Merchant 139,Mumbai,South Indian,17.44
+MER0140,QuickDrop Merchant 140,Delhi,Fast Food,12.31
+MER0141,QuickDrop Merchant 141,Bangalore,Fast Food,19.68
+MER0142,QuickDrop Merchant 142,Hyderabad,Fast Food,17.92
+MER0143,QuickDrop Merchant 143,Chennai,Fast Food,6.18
+MER0144,QuickDrop Merchant 144,Mumbai,Cafe,15.55
+MER0145,QuickDrop Merchant 145,Delhi,Chinese,16.78
+MER0146,QuickDrop Merchant 146,Bangalore,Cafe,21.35
+MER0147,QuickDrop Merchant 147,Hyderabad,Fast Food,10.29
+MER0148,QuickDrop Merchant 148,Chennai,South Indian,7.04
+MER0149,QuickDrop Merchant 149,Mumbai,Grocery,16.57
+MER0150,QuickDrop Merchant 150,Delhi,North Indian,16.89
+MER0151,QuickDrop Merchant 151,Bangalore,Grocery,19.75
+MER0152,QuickDrop Merchant 152,Hyderabad,Cafe,15.04
+MER0153,QuickDrop Merchant 153,Chennai,Chinese,8.96
+MER0154,QuickDrop Merchant 154,Mumbai,Bakery,15.7
+MER0155,QuickDrop Merchant 155,Delhi,Grocery,16.88
+MER0156,QuickDrop Merchant 156,Bangalore,Cafe,16.86
+MER0157,QuickDrop Merchant 157,Hyderabad,Fast Food,19.6
+MER0158,QuickDrop Merchant 158,Chennai,Grocery,12.42
+MER0159,QuickDrop Merchant 159,Mumbai,Fast Food,11.43
+MER0160,QuickDrop Merchant 160,Delhi,Chinese,17.97
+MER0161,QuickDrop Merchant 161,Bangalore,Bakery,16.08
+MER0162,QuickDrop Merchant 162,Hyderabad,Fast Food,16.36
+MER0163,QuickDrop Merchant 163,Chennai,Bakery,14.48
+MER0164,QuickDrop Merchant 164,Mumbai,Bakery,12.54
+MER0165,QuickDrop Merchant 165,Delhi,Chinese,18.89
+MER0166,QuickDrop Merchant 166,Bangalore,North Indian,20.24
+MER0167,QuickDrop Merchant 167,Hyderabad,Grocery,16.47
+MER0168,QuickDrop Merchant 168,Chennai,Fast Food,16.69
+MER0169,QuickDrop Merchant 169,Mumbai,Bakery,14.26
+MER0170,QuickDrop Merchant 170,Delhi,Grocery,13.74
+MER0171,QuickDrop Merchant 171,Bangalore,South Indian,16.33
+MER0172,QuickDrop Merchant 172,Hyderabad,Cafe,11.55
+MER0173,QuickDrop Merchant 173,Chennai,South Indian,10.77
+MER0174,QuickDrop Merchant 174,Mumbai,North Indian,16.02
+MER0175,QuickDrop Merchant 175,Delhi,Fast Food,16.83
+MER0176,QuickDrop Merchant 176,Bangalore,Cafe,21.48
+MER0177,QuickDrop Merchant 177,Hyderabad,Cafe,14.04
+MER0178,QuickDrop Merchant 178,Chennai,Cafe,15.36
+MER0179,QuickDrop Merchant 179,Mumbai,North Indian,14.21
+MER0180,QuickDrop Merchant 180,Delhi,Grocery,24.16
+MER0181,QuickDrop Merchant 181,Bangalore,North Indian,20.88
+MER0182,QuickDrop Merchant 182,Hyderabad,South Indian,11.43
+MER0183,QuickDrop Merchant 183,Chennai,Cafe,7.79
+MER0184,QuickDrop Merchant 184,Mumbai,North Indian,16.45
+MER0185,QuickDrop Merchant 185,Delhi,Grocery,15.33
+MER0186,QuickDrop Merchant 186,Bangalore,Bakery,21.14
+MER0187,QuickDrop Merchant 187,Hyderabad,Fast Food,15.42
+MER0188,QuickDrop Merchant 188,Chennai,Chinese,10.78
+MER0189,QuickDrop Merchant 189,Mumbai,Fast Food,12.46
+MER0190,QuickDrop Merchant 190,Delhi,South Indian,11.46
+MER0191,QuickDrop Merchant 191,Bangalore,South Indian,17.66
+MER0192,QuickDrop Merchant 192,Hyderabad,South Indian,16.57
+MER0193,QuickDrop Merchant 193,Chennai,Chinese,11.64
+MER0194,QuickDrop Merchant 194,Mumbai,Chinese,11.26
+MER0195,QuickDrop Merchant 195,Delhi,Grocery,16.52
+MER0196,QuickDrop Merchant 196,Bangalore,North Indian,20.16
+MER0197,QuickDrop Merchant 197,Hyderabad,South Indian,11.35
+MER0198,QuickDrop Merchant 198,Chennai,South Indian,11.46
+MER0199,QuickDrop Merchant 199,Mumbai,Cafe,15.17
+MER0200,QuickDrop Merchant 200,Delhi,Chinese,12.57
+MER0201,QuickDrop Merchant 201,Bangalore,South Indian,20.07
+MER0202,QuickDrop Merchant 202,Hyderabad,South Indian,15.68
+MER0203,QuickDrop Merchant 203,Chennai,Fast Food,14.25
+MER0204,QuickDrop Merchant 204,Mumbai,North Indian,18.16
+MER0205,QuickDrop Merchant 205,Delhi,Bakery,11.87
+MER0206,QuickDrop Merchant 206,Bangalore,North Indian,16.19
+MER0207,QuickDrop Merchant 207,Hyderabad,South Indian,15.55
+MER0208,QuickDrop Merchant 208,Chennai,South Indian,12.54
+MER0209,QuickDrop Merchant 209,Mumbai,Fast Food,16.55
+MER0210,QuickDrop Merchant 210,Delhi,Chinese,27.56
+MER0211,QuickDrop Merchant 211,Bangalore,South Indian,20.71
+MER0212,QuickDrop Merchant 212,Hyderabad,Chinese,17.41
+MER0213,QuickDrop Merchant 213,Chennai,Grocery,13.86
+MER0214,QuickDrop Merchant 214,Mumbai,North Indian,16.95
+MER0215,QuickDrop Merchant 215,Delhi,Grocery,15.05
+MER0216,QuickDrop Merchant 216,Bangalore,Bakery,21.28
+MER0217,QuickDrop Merchant 217,Hyderabad,North Indian,11.68
+MER0218,QuickDrop Merchant 218,Chennai,Cafe,10.29
+MER0219,QuickDrop Merchant 219,Mumbai,Grocery,13.54
+MER0220,QuickDrop Merchant 220,Delhi,Chinese,16.25
+MER0221,QuickDrop Merchant 221,Bangalore,Bakery,25.94
+MER0222,QuickDrop Merchant 222,Hyderabad,South Indian,8.4
+MER0223,QuickDrop Merchant 223,Chennai,South Indian,13.06
+MER0224,QuickDrop Merchant 224,Mumbai,Grocery,10.16
+MER0225,QuickDrop Merchant 225,Delhi,Grocery,14.58
+MER0226,QuickDrop Merchant 226,Bangalore,Fast Food,22.27
+MER0227,QuickDrop Merchant 227,Hyderabad,Grocery,14.19
+MER0228,QuickDrop Merchant 228,Chennai,Cafe,7.77
+MER0229,QuickDrop Merchant 229,Mumbai,Bakery,12.85
+MER0230,QuickDrop Merchant 230,Delhi,South Indian,18.04
+MER0231,QuickDrop Merchant 231,Bangalore,South Indian,16.81
+MER0232,QuickDrop Merchant 232,Hyderabad,North Indian,14.65
+MER0233,QuickDrop Merchant 233,Chennai,North Indian,11.14
+MER0234,QuickDrop Merchant 234,Mumbai,North Indian,13.05
+MER0235,QuickDrop Merchant 235,Delhi,Chinese,22.43
+MER0236,QuickDrop Merchant 236,Bangalore,Bakery,20.9
+MER0237,QuickDrop Merchant 237,Hyderabad,Fast Food,7.92
+MER0238,QuickDrop Merchant 238,Chennai,North Indian,11.56
+MER0239,QuickDrop Merchant 239,Mumbai,Cafe,13.01
+MER0240,QuickDrop Merchant 240,Delhi,Bakery,18.56
+MER0241,QuickDrop Merchant 241,Bangalore,Cafe,16.62
+MER0242,QuickDrop Merchant 242,Hyderabad,Chinese,13.66
+MER0243,QuickDrop Merchant 243,Chennai,Cafe,12.51
+MER0244,QuickDrop Merchant 244,Mumbai,Cafe,17.6
+MER0245,QuickDrop Merchant 245,Delhi,Cafe,12.4
+MER0246,QuickDrop Merchant 246,Bangalore,North Indian,18.0
+MER0247,QuickDrop Merchant 247,Hyderabad,Fast Food,12.58
+MER0248,QuickDrop Merchant 248,Chennai,North Indian,9.04
+MER0249,QuickDrop Merchant 249,Mumbai,Chinese,20.3
+MER0250,QuickDrop Merchant 250,Delhi,Fast Food,17.21

@@ -1,0 +1,6 @@
+city,total_orders,completed_orders,cancelled_orders,avg_delivery_time,cancellation_rate,sla_breach_rate
+Bangalore,12528,10127,2401,52.32,19.17,93.46
+Hyderabad,9991,8703,1288,39.23,12.89,44.8
+Chennai,7413,6783,630,34.33,8.5,23.03
+Mumbai,11105,9442,1663,48.48,14.98,84.72
+Delhi,8963,7557,1406,43.89,15.69,66.67

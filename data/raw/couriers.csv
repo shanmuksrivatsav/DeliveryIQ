@@ -1,0 +1,501 @@
+courier_id,city,vehicle_type,availability_status,experience_months
+COUR0001,Bangalore,Bicycle,Active,24
+COUR0002,Hyderabad,Scooter,Active,33
+COUR0003,Chennai,Scooter,Active,50
+COUR0004,Mumbai,Electric Bike,Active,44
+COUR0005,Delhi,Bike,Active,45
+COUR0006,Bangalore,Electric Bike,Active,41
+COUR0007,Hyderabad,Scooter,Active,57
+COUR0008,Chennai,Scooter,Active,15
+COUR0009,Mumbai,Bike,Active,32
+COUR0010,Delhi,Scooter,Active,11
+COUR0011,Bangalore,Electric Bike,Active,2
+COUR0012,Hyderabad,Bike,Active,23
+COUR0013,Chennai,Scooter,Active,39
+COUR0014,Mumbai,Bike,Active,37
+COUR0015,Delhi,Scooter,Active,38
+COUR0016,Bangalore,Bike,Active,60
+COUR0017,Hyderabad,Electric Bike,Inactive,27
+COUR0018,Chennai,Bike,Active,21
+COUR0019,Mumbai,Bike,Active,38
+COUR0020,Delhi,Bike,Active,30
+COUR0021,Bangalore,Scooter,Active,42
+COUR0022,Hyderabad,Bike,Active,47
+COUR0023,Chennai,Bike,Active,12
+COUR0024,Mumbai,Bike,Active,22
+COUR0025,Delhi,Scooter,Active,2
+COUR0026,Bangalore,Scooter,Active,7
+COUR0027,Hyderabad,Bike,Active,15
+COUR0028,Chennai,Scooter,Active,3
+COUR0029,Mumbai,Bike,Active,55
+COUR0030,Delhi,Electric Bike,Active,11
+COUR0031,Bangalore,Bike,Active,12
+COUR0032,Hyderabad,Electric Bike,Active,54
+COUR0033,Chennai,Bike,Active,48
+COUR0034,Mumbai,Bike,Active,57
+COUR0035,Delhi,Bike,Active,10
+COUR0036,Bangalore,Electric Bike,Active,35
+COUR0037,Hyderabad,Scooter,Active,58
+COUR0038,Chennai,Bike,Active,8
+COUR0039,Mumbai,Scooter,Active,35
+COUR0040,Delhi,Bike,Active,20
+COUR0041,Bangalore,Bicycle,Active,44
+COUR0042,Hyderabad,Bike,Active,12
+COUR0043,Chennai,Scooter,Active,60
+COUR0044,Mumbai,Scooter,Active,31
+COUR0045,Delhi,Bike,Active,21
+COUR0046,Bangalore,Bicycle,Inactive,41
+COUR0047,Hyderabad,Bike,Inactive,26
+COUR0048,Chennai,Scooter,Active,8
+COUR0049,Mumbai,Scooter,Active,14
+COUR0050,Delhi,Bike,Active,40
+COUR0051,Bangalore,Bike,Inactive,52
+COUR0052,Hyderabad,Bike,Active,12
+COUR0053,Chennai,Bike,Active,3
+COUR0054,Mumbai,Bike,Active,35
+COUR0055,Delhi,Bike,Inactive,19
+COUR0056,Bangalore,Scooter,Inactive,59
+COUR0057,Hyderabad,Electric Bike,Active,45
+COUR0058,Chennai,Electric Bike,Active,56
+COUR0059,Mumbai,Scooter,Active,49
+COUR0060,Delhi,Bike,Active,40
+COUR0061,Bangalore,Bike,Active,7
+COUR0062,Hyderabad,Scooter,Active,13
+COUR0063,Chennai,Bike,Active,4
+COUR0064,Mumbai,Bike,Active,27
+COUR0065,Delhi,Bike,Active,11
+COUR0066,Bangalore,Scooter,Active,23
+COUR0067,Hyderabad,Electric Bike,Active,35
+COUR0068,Chennai,Bike,Active,13
+COUR0069,Mumbai,Electric Bike,Active,41
+COUR0070,Delhi,Bike,Active,18
+COUR0071,Bangalore,Bike,Active,16
+COUR0072,Hyderabad,Scooter,Active,23
+COUR0073,Chennai,Scooter,Active,27
+COUR0074,Mumbai,Bicycle,Active,43
+COUR0075,Delhi,Bicycle,Active,4
+COUR0076,Bangalore,Bike,Active,45
+COUR0077,Hyderabad,Bike,Active,49
+COUR0078,Chennai,Bike,Active,15
+COUR0079,Mumbai,Bike,Active,57
+COUR0080,Delhi,Bike,Active,40
+COUR0081,Bangalore,Electric Bike,Active,57
+COUR0082,Hyderabad,Electric Bike,Active,31
+COUR0083,Chennai,Bike,Active,33
+COUR0084,Mumbai,Bike,Active,41
+COUR0085,Delhi,Electric Bike,Inactive,49
+COUR0086,Bangalore,Bicycle,Active,26
+COUR0087,Hyderabad,Scooter,Active,36
+COUR0088,Chennai,Bike,Active,1
+COUR0089,Mumbai,Electric Bike,Active,43
+COUR0090,Delhi,Scooter,Active,58
+COUR0091,Bangalore,Bike,Active,7
+COUR0092,Hyderabad,Scooter,Active,47
+COUR0093,Chennai,Electric Bike,Active,12
+COUR0094,Mumbai,Scooter,Active,55
+COUR0095,Delhi,Bike,Active,46
+COUR0096,Bangalore,Electric Bike,Active,45
+COUR0097,Hyderabad,Bike,Inactive,31
+COUR0098,Chennai,Scooter,Active,3
+COUR0099,Mumbai,Bike,Active,24
+COUR0100,Delhi,Bicycle,Active,41
+COUR0101,Bangalore,Electric Bike,Active,7
+COUR0102,Hyderabad,Electric Bike,Active,16
+COUR0103,Chennai,Bicycle,Active,30
+COUR0104,Mumbai,Scooter,Inactive,8
+COUR0105,Delhi,Scooter,Active,8
+COUR0106,Bangalore,Bike,Active,38
+COUR0107,Hyderabad,Electric Bike,Active,35
+COUR0108,Chennai,Scooter,Active,32
+COUR0109,Mumbai,Bike,Active,46
+COUR0110,Delhi,Bicycle,Active,26
+COUR0111,Bangalore,Bike,Active,53
+COUR0112,Hyderabad,Bike,Active,11
+COUR0113,Chennai,Scooter,Active,54
+COUR0114,Mumbai,Bike,Active,14
+COUR0115,Delhi,Bike,Active,37
+COUR0116,Bangalore,Electric Bike,Active,21
+COUR0117,Hyderabad,Bike,Active,28
+COUR0118,Chennai,Scooter,Active,29
+COUR0119,Mumbai,Scooter,Active,38
+COUR0120,Delhi,Electric Bike,Active,18
+COUR0121,Bangalore,Scooter,Active,40
+COUR0122,Hyderabad,Bike,Active,20
+COUR0123,Chennai,Bike,Active,40
+COUR0124,Mumbai,Bike,Active,1
+COUR0125,Delhi,Scooter,Active,20
+COUR0126,Bangalore,Scooter,Active,36
+COUR0127,Hyderabad,Bike,Active,37
+COUR0128,Chennai,Bike,Active,33
+COUR0129,Mumbai,Bike,Active,33
+COUR0130,Delhi,Bicycle,Active,30
+COUR0131,Bangalore,Bike,Active,34
+COUR0132,Hyderabad,Electric Bike,Active,26
+COUR0133,Chennai,Scooter,Active,35
+COUR0134,Mumbai,Bike,Active,50
+COUR0135,Delhi,Scooter,Active,19
+COUR0136,Bangalore,Bike,Active,11
+COUR0137,Hyderabad,Scooter,Active,26
+COUR0138,Chennai,Electric Bike,Active,11
+COUR0139,Mumbai,Bike,Active,3
+COUR0140,Delhi,Bike,Active,30
+COUR0141,Bangalore,Bike,Active,36
+COUR0142,Hyderabad,Scooter,Active,54
+COUR0143,Chennai,Scooter,Active,54
+COUR0144,Mumbai,Bike,Active,50
+COUR0145,Delhi,Bike,Active,35
+COUR0146,Bangalore,Scooter,Active,43
+COUR0147,Hyderabad,Bicycle,Active,20
+COUR0148,Chennai,Scooter,Active,16
+COUR0149,Mumbai,Scooter,Active,17
+COUR0150,Delhi,Bicycle,Active,7
+COUR0151,Bangalore,Scooter,Active,56
+COUR0152,Hyderabad,Bike,Active,29
+COUR0153,Chennai,Bicycle,Inactive,4
+COUR0154,Mumbai,Bike,Active,23
+COUR0155,Delhi,Scooter,Active,26
+COUR0156,Bangalore,Bike,Active,50
+COUR0157,Hyderabad,Scooter,Active,2
+COUR0158,Chennai,Electric Bike,Inactive,25
+COUR0159,Mumbai,Bike,Active,50
+COUR0160,Delhi,Scooter,Active,35
+COUR0161,Bangalore,Scooter,Active,19
+COUR0162,Hyderabad,Bike,Active,33
+COUR0163,Chennai,Bicycle,Inactive,59
+COUR0164,Mumbai,Bike,Active,31
+COUR0165,Delhi,Bike,Active,52
+COUR0166,Bangalore,Bike,Active,49
+COUR0167,Hyderabad,Bike,Active,45
+COUR0168,Chennai,Bike,Active,59
+COUR0169,Mumbai,Bike,Inactive,17
+COUR0170,Delhi,Bike,Active,3
+COUR0171,Bangalore,Bike,Active,22
+COUR0172,Hyderabad,Electric Bike,Active,60
+COUR0173,Chennai,Bike,Inactive,11
+COUR0174,Mumbai,Bike,Active,10
+COUR0175,Delhi,Bicycle,Active,21
+COUR0176,Bangalore,Electric Bike,Active,28
+COUR0177,Hyderabad,Electric Bike,Active,60
+COUR0178,Chennai,Bike,Active,55
+COUR0179,Mumbai,Bike,Active,22
+COUR0180,Delhi,Bike,Inactive,42
+COUR0181,Bangalore,Scooter,Active,2
+COUR0182,Hyderabad,Bike,Active,58
+COUR0183,Chennai,Bike,Active,44
+COUR0184,Mumbai,Bicycle,Active,15
+COUR0185,Delhi,Scooter,Active,7
+COUR0186,Bangalore,Bicycle,Active,35
+COUR0187,Hyderabad,Bike,Active,54
+COUR0188,Chennai,Bike,Active,22
+COUR0189,Mumbai,Scooter,Active,11
+COUR0190,Delhi,Scooter,Active,39
+COUR0191,Bangalore,Bike,Active,26
+COUR0192,Hyderabad,Bike,Active,6
+COUR0193,Chennai,Electric Bike,Active,46
+COUR0194,Mumbai,Bicycle,Active,50
+COUR0195,Delhi,Scooter,Active,30
+COUR0196,Bangalore,Scooter,Active,18
+COUR0197,Hyderabad,Scooter,Active,16
+COUR0198,Chennai,Scooter,Active,46
+COUR0199,Mumbai,Scooter,Active,11
+COUR0200,Delhi,Bike,Active,11
+COUR0201,Bangalore,Scooter,Active,46
+COUR0202,Hyderabad,Electric Bike,Active,8
+COUR0203,Chennai,Electric Bike,Active,24
+COUR0204,Mumbai,Scooter,Active,4
+COUR0205,Delhi,Bike,Active,55
+COUR0206,Bangalore,Scooter,Active,39
+COUR0207,Hyderabad,Bike,Active,20
+COUR0208,Chennai,Bike,Active,24
+COUR0209,Mumbai,Scooter,Active,10
+COUR0210,Delhi,Bike,Active,47
+COUR0211,Bangalore,Scooter,Active,8
+COUR0212,Hyderabad,Bicycle,Active,8
+COUR0213,Chennai,Bike,Active,52
+COUR0214,Mumbai,Electric Bike,Active,17
+COUR0215,Delhi,Bike,Inactive,14
+COUR0216,Bangalore,Bike,Active,33
+COUR0217,Hyderabad,Scooter,Active,8
+COUR0218,Chennai,Scooter,Active,56
+COUR0219,Mumbai,Bicycle,Active,16
+COUR0220,Delhi,Bicycle,Active,39
+COUR0221,Bangalore,Electric Bike,Active,3
+COUR0222,Hyderabad,Scooter,Active,57
+COUR0223,Chennai,Bike,Inactive,5
+COUR0224,Mumbai,Bike,Active,35
+COUR0225,Delhi,Scooter,Active,53
+COUR0226,Bangalore,Scooter,Active,44
+COUR0227,Hyderabad,Bike,Active,29
+COUR0228,Chennai,Scooter,Active,54
+COUR0229,Mumbai,Scooter,Inactive,47
+COUR0230,Delhi,Bike,Active,51
+COUR0231,Bangalore,Scooter,Active,37
+COUR0232,Hyderabad,Electric Bike,Active,44
+COUR0233,Chennai,Scooter,Active,56
+COUR0234,Mumbai,Bike,Active,31
+COUR0235,Delhi,Bike,Active,11
+COUR0236,Bangalore,Scooter,Active,60
+COUR0237,Hyderabad,Bike,Active,14
+COUR0238,Chennai,Bicycle,Active,39
+COUR0239,Mumbai,Scooter,Active,41
+COUR0240,Delhi,Bicycle,Active,58
+COUR0241,Bangalore,Bike,Active,37
+COUR0242,Hyderabad,Scooter,Active,3
+COUR0243,Chennai,Bike,Active,36
+COUR0244,Mumbai,Bike,Active,2
+COUR0245,Delhi,Scooter,Active,60
+COUR0246,Bangalore,Scooter,Active,7
+COUR0247,Hyderabad,Scooter,Active,27
+COUR0248,Chennai,Scooter,Active,19
+COUR0249,Mumbai,Bike,Active,18
+COUR0250,Delhi,Scooter,Active,34
+COUR0251,Bangalore,Bike,Active,58
+COUR0252,Hyderabad,Bicycle,Active,30
+COUR0253,Chennai,Scooter,Active,36
+COUR0254,Mumbai,Electric Bike,Active,50
+COUR0255,Delhi,Electric Bike,Active,46
+COUR0256,Bangalore,Scooter,Active,9
+COUR0257,Hyderabad,Electric Bike,Active,54
+COUR0258,Chennai,Scooter,Active,5
+COUR0259,Mumbai,Bike,Active,47
+COUR0260,Delhi,Scooter,Active,43
+COUR0261,Bangalore,Bicycle,Active,53
+COUR0262,Hyderabad,Bike,Active,13
+COUR0263,Chennai,Scooter,Inactive,29
+COUR0264,Mumbai,Electric Bike,Active,60
+COUR0265,Delhi,Bike,Active,20
+COUR0266,Bangalore,Electric Bike,Active,22
+COUR0267,Hyderabad,Bicycle,Active,51
+COUR0268,Chennai,Electric Bike,Active,49
+COUR0269,Mumbai,Electric Bike,Active,26
+COUR0270,Delhi,Electric Bike,Active,12
+COUR0271,Bangalore,Scooter,Active,14
+COUR0272,Hyderabad,Scooter,Active,28
+COUR0273,Chennai,Bicycle,Active,6
+COUR0274,Mumbai,Scooter,Active,32
+COUR0275,Delhi,Bicycle,Active,59
+COUR0276,Bangalore,Bike,Active,53
+COUR0277,Hyderabad,Bike,Active,43
+COUR0278,Chennai,Electric Bike,Inactive,47
+COUR0279,Mumbai,Scooter,Active,54
+COUR0280,Delhi,Bike,Active,4
+COUR0281,Bangalore,Bike,Active,56
+COUR0282,Hyderabad,Bike,Active,14
+COUR0283,Chennai,Bike,Active,6
+COUR0284,Mumbai,Scooter,Active,48
+COUR0285,Delhi,Scooter,Active,49
+COUR0286,Bangalore,Scooter,Inactive,1
+COUR0287,Hyderabad,Bicycle,Active,13
+COUR0288,Chennai,Bike,Active,48
+COUR0289,Mumbai,Scooter,Active,16
+COUR0290,Delhi,Bicycle,Active,16
+COUR0291,Bangalore,Electric Bike,Active,55
+COUR0292,Hyderabad,Scooter,Active,9
+COUR0293,Chennai,Scooter,Active,8
+COUR0294,Mumbai,Bike,Active,37
+COUR0295,Delhi,Bike,Active,53
+COUR0296,Bangalore,Scooter,Active,33
+COUR0297,Hyderabad,Scooter,Active,21
+COUR0298,Chennai,Bike,Active,14
+COUR0299,Mumbai,Scooter,Active,5
+COUR0300,Delhi,Electric Bike,Inactive,51
+COUR0301,Bangalore,Bicycle,Active,25
+COUR0302,Hyderabad,Bicycle,Active,29
+COUR0303,Chennai,Bike,Active,33
+COUR0304,Mumbai,Scooter,Active,16
+COUR0305,Delhi,Bike,Active,40
+COUR0306,Bangalore,Bike,Active,22
+COUR0307,Hyderabad,Scooter,Inactive,49
+COUR0308,Chennai,Bicycle,Active,24
+COUR0309,Mumbai,Scooter,Active,43
+COUR0310,Delhi,Bike,Active,56
+COUR0311,Bangalore,Bike,Active,38
+COUR0312,Hyderabad,Scooter,Active,23
+COUR0313,Chennai,Bicycle,Active,25
+COUR0314,Mumbai,Bike,Active,44
+COUR0315,Delhi,Scooter,Active,54
+COUR0316,Bangalore,Scooter,Active,32
+COUR0317,Hyderabad,Bike,Active,11
+COUR0318,Chennai,Scooter,Active,50
+COUR0319,Mumbai,Scooter,Active,22
+COUR0320,Delhi,Electric Bike,Active,34
+COUR0321,Bangalore,Bike,Active,17
+COUR0322,Hyderabad,Bike,Active,27
+COUR0323,Chennai,Bike,Active,40
+COUR0324,Mumbai,Electric Bike,Active,21
+COUR0325,Delhi,Scooter,Active,35
+COUR0326,Bangalore,Electric Bike,Active,20
+COUR0327,Hyderabad,Bike,Active,24
+COUR0328,Chennai,Electric Bike,Active,43
+COUR0329,Mumbai,Scooter,Active,32
+COUR0330,Delhi,Electric Bike,Active,10
+COUR0331,Bangalore,Scooter,Active,9
+COUR0332,Hyderabad,Electric Bike,Active,7
+COUR0333,Chennai,Bike,Active,18
+COUR0334,Mumbai,Scooter,Active,38
+COUR0335,Delhi,Bike,Active,14
+COUR0336,Bangalore,Electric Bike,Active,37
+COUR0337,Hyderabad,Bicycle,Active,26
+COUR0338,Chennai,Bike,Active,59
+COUR0339,Mumbai,Scooter,Active,45
+COUR0340,Delhi,Electric Bike,Active,12
+COUR0341,Bangalore,Scooter,Active,18
+COUR0342,Hyderabad,Electric Bike,Active,49
+COUR0343,Chennai,Bike,Active,23
+COUR0344,Mumbai,Bike,Active,54
+COUR0345,Delhi,Bicycle,Active,48
+COUR0346,Bangalore,Electric Bike,Active,32
+COUR0347,Hyderabad,Bike,Active,13
+COUR0348,Chennai,Bike,Inactive,52
+COUR0349,Mumbai,Scooter,Active,8
+COUR0350,Delhi,Bicycle,Active,54
+COUR0351,Bangalore,Bicycle,Active,47
+COUR0352,Hyderabad,Bicycle,Active,20
+COUR0353,Chennai,Electric Bike,Active,49
+COUR0354,Mumbai,Scooter,Active,32
+COUR0355,Delhi,Bike,Active,42
+COUR0356,Bangalore,Scooter,Inactive,15
+COUR0357,Hyderabad,Scooter,Active,19
+COUR0358,Chennai,Bicycle,Active,54
+COUR0359,Mumbai,Bike,Active,1
+COUR0360,Delhi,Scooter,Active,8
+COUR0361,Bangalore,Electric Bike,Active,33
+COUR0362,Hyderabad,Bicycle,Active,2
+COUR0363,Chennai,Bike,Active,9
+COUR0364,Mumbai,Bike,Active,3
+COUR0365,Delhi,Electric Bike,Active,55
+COUR0366,Bangalore,Bike,Active,58
+COUR0367,Hyderabad,Bike,Active,42
+COUR0368,Chennai,Bike,Active,1
+COUR0369,Mumbai,Bike,Active,2
+COUR0370,Delhi,Bike,Active,45
+COUR0371,Bangalore,Scooter,Active,7
+COUR0372,Hyderabad,Scooter,Active,24
+COUR0373,Chennai,Electric Bike,Active,36
+COUR0374,Mumbai,Scooter,Active,31
+COUR0375,Delhi,Scooter,Active,41
+COUR0376,Bangalore,Electric Bike,Active,18
+COUR0377,Hyderabad,Scooter,Active,38
+COUR0378,Chennai,Scooter,Active,10
+COUR0379,Mumbai,Scooter,Inactive,56
+COUR0380,Delhi,Electric Bike,Active,12
+COUR0381,Bangalore,Bike,Active,32
+COUR0382,Hyderabad,Bicycle,Active,12
+COUR0383,Chennai,Bike,Active,57
+COUR0384,Mumbai,Scooter,Active,12
+COUR0385,Delhi,Bike,Active,54
+COUR0386,Bangalore,Scooter,Active,20
+COUR0387,Hyderabad,Bike,Active,45
+COUR0388,Chennai,Bike,Active,1
+COUR0389,Mumbai,Bike,Active,45
+COUR0390,Delhi,Scooter,Active,60
+COUR0391,Bangalore,Bike,Active,39
+COUR0392,Hyderabad,Bike,Active,26
+COUR0393,Chennai,Electric Bike,Active,9
+COUR0394,Mumbai,Bike,Active,27
+COUR0395,Delhi,Electric Bike,Active,1
+COUR0396,Bangalore,Bike,Active,21
+COUR0397,Hyderabad,Bike,Active,16
+COUR0398,Chennai,Bike,Inactive,37
+COUR0399,Mumbai,Electric Bike,Active,30
+COUR0400,Delhi,Bike,Active,13
+COUR0401,Bangalore,Bicycle,Active,29
+COUR0402,Hyderabad,Bike,Active,14
+COUR0403,Chennai,Scooter,Active,3
+COUR0404,Mumbai,Scooter,Active,5
+COUR0405,Delhi,Scooter,Active,12
+COUR0406,Bangalore,Bike,Active,17
+COUR0407,Hyderabad,Bike,Inactive,50
+COUR0408,Chennai,Bike,Active,8
+COUR0409,Mumbai,Electric Bike,Active,11
+COUR0410,Delhi,Scooter,Inactive,5
+COUR0411,Bangalore,Scooter,Active,17
+COUR0412,Hyderabad,Bike,Active,10
+COUR0413,Chennai,Bicycle,Active,19
+COUR0414,Mumbai,Electric Bike,Inactive,9
+COUR0415,Delhi,Bike,Active,42
+COUR0416,Bangalore,Bike,Active,12
+COUR0417,Hyderabad,Bike,Active,49
+COUR0418,Chennai,Bike,Inactive,59
+COUR0419,Mumbai,Electric Bike,Active,38
+COUR0420,Delhi,Bike,Active,29
+COUR0421,Bangalore,Bicycle,Active,12
+COUR0422,Hyderabad,Bike,Active,44
+COUR0423,Chennai,Bike,Active,23
+COUR0424,Mumbai,Bike,Active,9
+COUR0425,Delhi,Scooter,Active,30
+COUR0426,Bangalore,Scooter,Active,36
+COUR0427,Hyderabad,Bike,Inactive,9
+COUR0428,Chennai,Bike,Active,45
+COUR0429,Mumbai,Bike,Active,8
+COUR0430,Delhi,Bike,Active,7
+COUR0431,Bangalore,Scooter,Active,60
+COUR0432,Hyderabad,Scooter,Inactive,6
+COUR0433,Chennai,Bike,Active,57
+COUR0434,Mumbai,Bike,Active,19
+COUR0435,Delhi,Scooter,Active,57
+COUR0436,Bangalore,Bike,Active,28
+COUR0437,Hyderabad,Bicycle,Inactive,33
+COUR0438,Chennai,Scooter,Active,30
+COUR0439,Mumbai,Bike,Active,1
+COUR0440,Delhi,Scooter,Active,30
+COUR0441,Bangalore,Bike,Active,15
+COUR0442,Hyderabad,Bike,Active,6
+COUR0443,Chennai,Electric Bike,Active,3
+COUR0444,Mumbai,Scooter,Active,37
+COUR0445,Delhi,Bike,Active,3
+COUR0446,Bangalore,Bike,Active,47
+COUR0447,Hyderabad,Bicycle,Inactive,50
+COUR0448,Chennai,Electric Bike,Inactive,26
+COUR0449,Mumbai,Scooter,Active,9
+COUR0450,Delhi,Bicycle,Active,15
+COUR0451,Bangalore,Bike,Active,28
+COUR0452,Hyderabad,Bike,Inactive,3
+COUR0453,Chennai,Scooter,Active,37
+COUR0454,Mumbai,Electric Bike,Active,18
+COUR0455,Delhi,Bike,Active,55
+COUR0456,Bangalore,Bike,Active,11
+COUR0457,Hyderabad,Bike,Active,44
+COUR0458,Chennai,Electric Bike,Active,1
+COUR0459,Mumbai,Bike,Active,57
+COUR0460,Delhi,Bike,Active,4
+COUR0461,Bangalore,Bike,Active,25
+COUR0462,Hyderabad,Bike,Active,46
+COUR0463,Chennai,Electric Bike,Active,38
+COUR0464,Mumbai,Bike,Active,34
+COUR0465,Delhi,Scooter,Active,37
+COUR0466,Bangalore,Electric Bike,Active,8
+COUR0467,Hyderabad,Bike,Active,38
+COUR0468,Chennai,Electric Bike,Active,25
+COUR0469,Mumbai,Scooter,Active,10
+COUR0470,Delhi,Bicycle,Active,32
+COUR0471,Bangalore,Bike,Active,54
+COUR0472,Hyderabad,Scooter,Active,50
+COUR0473,Chennai,Scooter,Active,46
+COUR0474,Mumbai,Scooter,Active,35
+COUR0475,Delhi,Bicycle,Active,35
+COUR0476,Bangalore,Electric Bike,Inactive,55
+COUR0477,Hyderabad,Electric Bike,Active,31
+COUR0478,Chennai,Electric Bike,Active,3
+COUR0479,Mumbai,Bike,Inactive,53
+COUR0480,Delhi,Bicycle,Active,18
+COUR0481,Bangalore,Scooter,Active,8
+COUR0482,Hyderabad,Electric Bike,Active,16
+COUR0483,Chennai,Electric Bike,Active,7
+COUR0484,Mumbai,Scooter,Active,6
+COUR0485,Delhi,Scooter,Active,24
+COUR0486,Bangalore,Scooter,Active,10
+COUR0487,Hyderabad,Bicycle,Inactive,20
+COUR0488,Chennai,Bike,Active,41
+COUR0489,Mumbai,Bike,Active,1
+COUR0490,Delhi,Bike,Active,49
+COUR0491,Bangalore,Bike,Active,2
+COUR0492,Hyderabad,Bike,Active,37
+COUR0493,Chennai,Scooter,Active,38
+COUR0494,Mumbai,Electric Bike,Active,26
+COUR0495,Delhi,Bike,Active,4
+COUR0496,Bangalore,Bike,Active,18
+COUR0497,Hyderabad,Electric Bike,Active,52
+COUR0498,Chennai,Bike,Active,59
+COUR0499,Mumbai,Bike,Active,59
+COUR0500,Delhi,Bike,Active,29
